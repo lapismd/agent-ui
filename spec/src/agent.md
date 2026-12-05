@@ -25,15 +25,15 @@ Current registry dependency coordinates; qualification remains separate.
 <!-- prettier-ignore -->
 | Manifest | Dependency | Range | Locked version |
 | --- | --- | --- | --- |
-| `package.json` (devDependencies) | `@lapismd/design-core` | `^0.13.8` | `0.13.8` |
+| `package.json` (devDependencies) | `@lapismd/design-core` | `^0.13.9` | `0.13.9` |
 | `package.json` (devDependencies) | `@lapismd/jj-history` | `^0.1.0` | `0.1.0` |
 | `package.json` (devDependencies) | `@lapismd/mira` | `~0.2.0` | `0.2.0` |
 | `package.json` (devDependencies) | `@lapismd/spec-validator` | `^0.2.1` | `0.2.1` |
-| `packages/agent-ui/package.json` (dependencies) | `@lapismd/design-core` | `^0.13.8` | `0.13.8` |
-| `packages/repository-ui/package.json` (dependencies) | `@lapismd/design-core` | `^0.13.8` | `0.13.8` |
+| `packages/agent-ui/package.json` (dependencies) | `@lapismd/design-core` | `^0.13.9` | `0.13.9` |
+| `packages/repository-ui/package.json` (dependencies) | `@lapismd/design-core` | `^0.13.9` | `0.13.9` |
 | `packages/repository-ui/package.json` (dependencies) | `@lapismd/jj-history` | `^0.1.0` | `0.1.0` |
 
-Manifest, peer and integrity facts SHA256: `99774c82a4df26cbca6273284d08ab47271357158af9391281e7db3046b6cc8c`.
+Manifest, peer and integrity facts SHA256: `d64e392fbce02c543f2c58113698a9335ddc2a4f9f3c860ba1843125dc8d8a42`.
 
 <!-- dependency-intake:ui-registry:end -->
 
