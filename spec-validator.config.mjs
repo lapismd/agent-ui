@@ -39,6 +39,7 @@ export default defineConfig(headingRequirements(), {
     verification: singleIdVerification(),
     book: true,
     specFirst: {
+      dependencyUpdates: true,
       mode: "mapped",
       canonicalPattern: "^spec/src/(?:agent|repository|governance)\\.md$",
       protected: [
