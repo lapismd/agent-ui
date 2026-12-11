@@ -55,7 +55,7 @@
     "@lapismd/design-core": "^0.13.9",
     "@lapismd/jj-history": "^0.1.0",
     "@lapismd/mira": "~0.2.0",
-    "@lapismd/spec-validator": "^0.2.1",
+    "@lapismd/spec-validator": "^0.2.2",
     "@lucide/svelte": "^1.57.0",
     "@playwright/test": "1.61.1",
     "@storybook/addon-a11y": "10.6.7",
