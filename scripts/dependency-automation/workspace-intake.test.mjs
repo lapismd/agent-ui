@@ -1,45 +1,18 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { readFileSync } from "node:fs";
-import { gunzipSync } from "node:zlib";
 import YAML from "yaml";
-import { intakeFacts, intakeSlot, verifyIntake } from "./workspace-intake.mjs";
+import { intakeFacts, verifyIntake } from "./workspace-intake.mjs";
 import ranges from "./ranges.mjs";
 
-const read = (path) =>
-  readFileSync(new URL("../../" + path, import.meta.url), "utf8");
-const policyBytes = read(".github/dependency-automation/canonical-intake.json");
-const policy = JSON.parse(policyBytes);
-const fixture = (name) =>
-  JSON.parse(
-    gunzipSync(
-      readFileSync(
-        new URL("../fixtures/" + name + "-intake.json.gz", import.meta.url),
-      ),
-    ),
-  );
-const actual = fixture("workspace");
-const documents = (files) =>
-  Object.fromEntries(
-    policy.chapters.map((path) => [
-      path,
-      "# Contract\n\n" + intakeSlot(policy, intakeFacts(policy, files)) + "\n",
-    ]),
-  );
-function data() {
-  const before = structuredClone(actual.before),
-    files = structuredClone(actual.after);
-  return {
-    policyBytes,
-    basePolicyBytes: policyBytes,
-    before,
-    files,
-    documents: documents(files),
-    baseDocuments: documents(before),
-    changedFiles: ["package.json", "pnpm-lock.yaml", ...policy.chapters],
-  };
-}
-const sdk = "@lapismd/spec-validator";
+import {
+  actual,
+  data,
+  documents,
+  policy,
+  policyBytes,
+  sdk,
+} from "./workspace-intake-fixture.mjs";
+
 const changeLock = (d, mutate) => {
   const lock = YAML.parse(d.files["pnpm-lock.yaml"]);
   mutate(lock);

@@ -520,3 +520,7 @@ fresh PR CI and actual main guard execution remain required. Evidence is in
 `spec/records/2026-11-16-version-runtime-guard.md`.
 
 - Agent UI dependency release follow-up: genuine bot42 merged as `e2a5a2c1`; actual version44 proposes Agent UI0.2.9/Repository UI0.2.7. [Consumed-note repair](spec/records/2026-11-18-consumed-version-note.md) retains the original governance/quality failures; source fix/main and regenerated version/current publisher qualification remain pending.
+
+Dependency contract maintenance: source slots no longer repeat registry versions.
+The graph-preserving migration passes 93 governance and 239 unit tests plus spec
+checks in fresh Linux Docker workers; released validator adoption follows.
